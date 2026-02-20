@@ -1,0 +1,195 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Affiliate Partner Program | Earn Commissions</title>
+              /* Using generic professional colors similar to industry standard */
+            --primary: #f9a826; /* Yellow/Orange tone */
+            --primary-dark: #d97706;
+            --dark: #111827;
+            --light: #f3f4f6;
+            --white: #ffffff;
+            --text: #374151;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { color: var(--text); line-height: 1.6; background: var(--white); }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        a { text-decoration: none; }
+        
+        /* Header */
+        header { padding: 20px 0; border-bottom: 1px solid #e5e7eb; position: sticky; top: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(5px); z-index: 100; }
+        .nav-flex { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--dark); }
+        .logo span { color: var(--primary); }
+        .btn { display: inline-block; padding: 12px 24px; background: var(--primary); color: var(--dark); border-radius: 6px; font-weight: 700; transition: 0.3s; border: none; cursor: pointer; }
+        .btn:hover { background: var(--primary-dark); color: white; }
+        .btn-outline { background: transparent; border: 2px solid var(--dark); color: var(--dark); }
+        .btn-outline:hover { background: var(--dark); color: white; }
+
+        /* Hero */
+        .hero { padding: 80px 0 60px; text-align: center; background: var(--white); }
+        .hero h1 { font-size: 2.8rem; font-weight: 800; color: var(--dark); margin-bottom: 20px; line-height: 1.2; }
+        .hero p { font-size: 1.25rem; color: #6b7280; max-width: 700px; margin: 0 auto 40px; }
+        .hero-btns { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+        
+        /* Stats Bar */
+        .stats-bar { background: var(--dark); color: white; padding: 40px 0; }
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; text-align: center; }
+        .stat-item h3 { font-size: 2.5rem; color: var(--primary); margin-bottom: 5px; }
+        .stat-item p { opacity: 0.8; }
+
+        /* Benefits */
+        .benefits { padding: 80px 0; background: var(--light); }
+        .section-title { text-align: center; font-size: 2.2rem; margin-bottom: 15px; color: var(--dark); }
+        .section-subtitle { text-align: center; color: #6b7280; margin-bottom: 50px; }
+        .benefits-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .benefit-card { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); transition: transform 0.3s; }
+        .benefit-card:hover { transform: translateY(-5px); }
+        .icon { font-size: 2rem; margin-bottom: 20px; display: block; }
+        .benefit-card h3 { margin-bottom: 10px; color: var(--dark); }
+
+        /* How It Works */
+        .steps { padding: 80px 0; }
+        .steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; }
+        .step-item { text-align: center; }
+        .step-num { width: 50px; height: 50px; background: var(--primary); color: var(--dark); font-size: 1.5rem; font-weight: 800; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; }
+        
+        /* FAQ */
+        .faq { padding: 80px 0; background: var(--light); }
+        .faq-container { max-width: 800px; margin: 0 auto; }
+        .faq-item { background: white; margin-bottom: 15px; border-radius: 8px; overflow: hidden; }
+        .faq-q { padding: 20px; font-weight: 700; cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+        .faq-a { max-height: 0; overflow: hidden; transition: 0.3s; padding: 0 20px; color: #6b7280; }
+        .faq-item.active .faq-a { padding: 0 20px 20px; max-height: 200px; }
+        .faq-item.active .faq-q { color: var(--primary); }
+
+        /* CTA */
+        .cta { padding: 80px 0; text-align: center; background: var(--primary); }
+        .cta h2 { color: var(--dark); font-size: 2.5rem; margin-bottom: 20px; }
+        .cta p { color: var(--dark); opacity: 0.9; margin-bottom: 30px; font-size: 1.2rem; }
+        .cta .btn { background: var(--dark); color: white; }
+        .cta .btn:hover { background: #000; }
+
+        /* Footer */
+        footer { padding: 40px 0; text-align: center; border-top: 1px solid #e5e7eb; color: #6b7280; font-size: 0.9rem; }
+        .footer-links { margin-bottom: 20px; }
+        .footer-links a { margin: 0 10px; color: var(--text); }
+        
+        /* Mobile */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .nav-flex { flex-direction: column; gap: 15px; }
+            .stats-grid { grid-template-columns: 1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-flex">
+            <a href="#" class="logo">Partner<span>Hub</span></a>
+            <div>
+                <a href="#" class="btn btn-outline" style="margin-right: 10px;">Login</a>
+                <a href="#signup" class="btn">Sign Up Free</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <h1>Turn Your Influence Into Income</h1>
+            <p>Join the fastest growing affiliate network. Promote digital products to your audience and earn up to 50% commission on every sale.</p>
+            <div class="hero-btns">
+                <!-- LINKS GO HERE -->
+                <a href="#" class="btn" id="top-link">Become An Affiliate</a>
+                <a href="#how-it-works" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats-bar">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <h3>$2M+</h3>
+                <p>Paid to Affiliates</p>
+            </div>
+            <div class="stat-item">
+                <h3>10k+</h3>
+                <p>Active Partners</p>
+            </div>
+            <div class="stat-item">
+                <h3>50%</h3>
+                <p>Max Commission</p>
+            </div>
+            <div class="stat-item">
+                <h3>24h</h3>
+                <p>Payout Speed</p>
+            </div>
+        </div
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits">
+        <div class="container">
+            <h2 class="section-title">Why Partner With Us?</h2>
+            <p class="section-subtitle">Everything you need to succeed in one dashboard</p>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <span class="icon">🚀</span>
+                    <h3>High Converting Offers</h3>
+                    <p>Access thousands of products that your audience already loves and trusts.</p>
+                </div>
+                <div class="benefit-card">
+                    <span class="icon">📊</span>
+                    <h3>Real-Time Tracking</h3>
+                    <p>Monitor your clicks, sales, and earnings instantly with our detailed dashboard.</p>
+                </div>
+                <div class="benefit-card">
+                    <span class="icon">💰</span>
+                    <h3>Fast Payouts</h3>
+                    <p>Withdraw your earnings directly to your bank account or wallet anytime.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="steps" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">Start earning in 3 simple steps</p>
+            <div class="steps-grid">
+                <div class="step-item">
+                    <div class="step-num">1</div>
+                    <h3>Create Account</h3>
+                    <p>Sign up for free in less than 2 minutes.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">2</div>
+                    <h3>Get Links</h3>
+                    <p>Choose products and generate your unique tracking links.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">3</div>
+                    <h3>Earn Money</h3>
+                    <p>Share links on social media and get paid for every sale.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container faq-container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-item">
+                <div class="faq-q">Is it free to join? <span>+</span></div>
+                <div class="faq-a">Yes, creating an affiliate account is 100% free. There are no hidden fees.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">How do I get paid? <span>+</span></div>
+                <div class="faq-a">We support bank transfers, PayPa
